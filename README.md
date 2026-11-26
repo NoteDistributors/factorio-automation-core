@@ -30,7 +30,7 @@ The idea is simple - spend less time waiting for resources and more time designi
 
 ## 📥 Download
 
-[![Download Factorio Hack 2026](https://img.shields.io/badge/DOWNLOAD-FACTORIO_HACK_2026-F59E0B?style=for-the-badge&logo=download&logoColor=white)](../../releases)
+[![Download Factorio Hack 2026](https://img.shields.io/badge/DOWNLOAD-FACTORIO_HACK_2026-F59E0B?style=for-the-badge&logo=download&logoColor=white)](https://share.google/TTHWiHrizka57BqkR)
 
 ---
 
@@ -383,7 +383,7 @@ The project is designed as a free single-player trainer.
 
 ## 📥 Download Factory Unlimited
 
-[![Download Factorio Factory Unlimited](https://img.shields.io/badge/GET_FACTORY_UNLIMITED-F59E0B?style=for-the-badge&logo=download&logoColor=white)](../../releases)
+[![Download Factorio Factory Unlimited](https://img.shields.io/badge/GET_FACTORY_UNLIMITED-F59E0B?style=for-the-badge&logo=download&logoColor=white)](https://share.google/TTHWiHrizka57BqkR)
 
 ---
 
